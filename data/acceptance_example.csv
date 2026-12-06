@@ -1,0 +1,3 @@
+source_record_id,supplier_id,supplier_name,invoice_number,invoice_date,gross_amount
+SRC-1,SUP-ABC,ABC Supplies,INV-1048,2026-09-10,1250.00
+SRC-2,SUP-ABC,ABC Supplies,INV104B,2026-09-11,1250.00

@@ -1,0 +1,7 @@
+streamlit==1.50.0
+psycopg[binary]==3.2.10
+scikit-learn==1.8.0
+pandas==2.2.3
+python-dotenv==1.1.1
+joblib==1.5.3
+pytest==9.0.2

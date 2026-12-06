@@ -1,0 +1,19 @@
+services:
+  db:
+    image: postgres:17-alpine
+    container_name: traceledger-postgres
+    environment:
+      POSTGRES_USER: traceledger
+      POSTGRES_PASSWORD: traceledger_dev
+      POSTGRES_DB: traceledger
+    ports:
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - traceledger_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U traceledger -d traceledger"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+volumes:
+  traceledger_pgdata:
